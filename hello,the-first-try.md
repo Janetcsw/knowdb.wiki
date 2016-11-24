@@ -15,8 +15,8 @@
 <p>
 请有序坐好～～
 </p>
-<img src="http://img5.imgtn.bdimg.com/it/u=1039667765,364201626&fm=21&gp=0.jpg">
 
+![](http://img5.imgtn.bdimg.com/it/u=1039667765,364201626&fm=21&gp=0.jpg)
 <h2>来个笑话热热场</h2>
 <p>
 早上舍友咳嗽，误将泄药当成咳嗽药给他吃了。
