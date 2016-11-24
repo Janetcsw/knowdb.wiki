@@ -15,7 +15,7 @@
 <p>
 请有序坐好～～
 </p>
-<img src="http://img5.imgtn.bdimg.com/it/u=1039667765,364201626&fm=21&gp=0.jpg" alt="" style="width: 350px;">
+<img src="http://img5.imgtn.bdimg.com/it/u=1039667765,364201626&fm=21&gp=0.jpg">
 
 <h2>来个笑话热热场</h2>
 <p>
